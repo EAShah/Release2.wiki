@@ -1,7 +1,7 @@
 # Sprint Period
 
-* From - 22nd Feb, 2018
-* To - 27th Feb, 2018
+__From__ - 22nd Feb, 2018
+__To__  - 27th Feb, 2018
 
 # Backlog
 ### During this sprint, the developer created:
