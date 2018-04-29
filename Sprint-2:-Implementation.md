@@ -1,8 +1,8 @@
 # Sprint Period
 
-__From__ - 4th April, 2018
+__From__ - 6th March, 2018
 
-__To__ - 18th April, 2018
+__To__ - 21st March, 2018
 
 # Backlog
 
