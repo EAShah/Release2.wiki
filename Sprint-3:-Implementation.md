@@ -5,6 +5,7 @@ __From__ - 21st March, 2018
 __To__ -  4th April, 2018
 
 # Backlog
+The main objectives for the third sprint include creating a controller and views for the extension request and a controller without views for the progress review controller. The competency and assignment controllers and views were amended due to existence of errors. 
 
 During this sprint, 6 use cases and 8 user interfaces were implemented. The details of the use
 case and user interfaces are discussed as follows:
